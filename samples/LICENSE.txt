@@ -1,0 +1,49 @@
+Photo Frame — Default Sample Landscape Photos
+==============================================
+
+All 8 images in this folder are real landscape photographs released under
+CC0 1.0 Universal (Public Domain Dedication) — no attribution is required.
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+Source files were downloaded from Wikimedia Commons on 2026-12-22 and resized
+to max 1920px wide (JPEG, EXIF removed).
+
+1. sample-01.jpg — Matterhorn at sunset
+   Author: Sam Ferrara (Unsplash)
+   Source: https://commons.wikimedia.org/wiki/File:Matterhorn_sunset_2016_(Unsplash).jpg
+   License: CC0 1.0 Universal (Public Domain Dedication) — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+2. sample-02.jpg — Coastline at Pointe du Hoc
+   Author: Jebulon (Wikimedia Commons)
+   Source: https://commons.wikimedia.org/wiki/File:Coast_line_from_Pointe_du_Hoc.jpg
+   License: CC0 1.0 Universal (Public Domain Dedication) — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+3. sample-03.jpg — Tree-lined bridleway in Athelhampton
+   Author: DimiTalen (Wikimedia Commons)
+   Source: https://commons.wikimedia.org/wiki/File:Densely_tree-lined_bridleway_in_Athelhampton,_2024.jpg
+   License: CC0 1.0 Universal (Public Domain Dedication) — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+4. sample-04.jpg — Clouds mirrored in a mountain lake
+   Author: Ales Krivec (Unsplash)
+   Source: https://commons.wikimedia.org/wiki/File:Clouds_mirrored_in_a_mountain_lake_(Unsplash).jpg
+   License: CC0 1.0 Universal (Public Domain Dedication) — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+5. sample-05.jpg — Sunset over Lake Ondozero
+   Author: Vsatinet (Wikimedia Commons)
+   Source: https://commons.wikimedia.org/wiki/File:Sunset_over_Ondozero.jpg
+   License: CC0 1.0 Universal (Public Domain Dedication) — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+6. sample-06.jpg — Alpine meadow in the Alps
+   Author: Andreas Mischok (Poly Haven)
+   Source: https://commons.wikimedia.org/wiki/File:Alps_field_-_Panorama_(Andreas_Mischok_via_Poly_Haven).jpg
+   License: CC0 1.0 Universal (Public Domain Dedication) — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+7. sample-07.jpg — Snow-capped Silverthrone Mountain
+   Author: Vitamin (Pixabay)
+   Source: https://commons.wikimedia.org/wiki/File:Snow_Capped_Silverthrone_Mountain_Canada.jpg
+   License: CC0 1.0 Universal (Public Domain Dedication) — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+8. sample-08.jpg — Sun rays through a misty valley
+   Author: Jonas Verstuyft (Unsplash)
+   Source: https://commons.wikimedia.org/wiki/File:Sun_rays_through_the_fog_(Unsplash).jpg
+   License: CC0 1.0 Universal (Public Domain Dedication) — http://creativecommons.org/publicdomain/zero/1.0/deed.en
